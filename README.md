@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Terminal: whoami, x0st34lth. An ASCII cat blinks and the letters x0 swap into 0x.">
+  <img src="header.svg" width="100%" alt="Terminal: whoami, x0st34lth. A radar sweeps and the letters x0 swap into 0x.">
 </p>
 
 <p align="center"><code>x0 ⇄ 0x</code></p>
